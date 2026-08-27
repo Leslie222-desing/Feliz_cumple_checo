@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #2d6411, #764ba2);
+}
+
+.tarjeta {
+    width: 100%;
+    max-width: 750px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.453);
+
+    border-radius: 25px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.pequeno {
+    color: #59a24b;
+    font-size: 18px;
+
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #333;
+
+    font-size: 38px;
+
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #666;
+
+    margin-bottom: 25px;
+}
+
+/* Código Java */
+
+.codigo {
+    text-align: left;
+
+    background: #1e1e1e;
+
+    color: #d4d4d4;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    overflow-x: auto;
+
+    margin-bottom: 25px;
+}
+
+.codigo pre {
+    font-family: Consolas, monospace;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+/* Botón */
+
+button {
+    border: none;
+
+    padding: 15px 30px;
+
+    border-radius: 30px;
+
+    background: #61a24b;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+
+    background: #667eea;
+}
+
+/* Consola */
+
+.consola {
+    margin-top: 30px;
+
+    background: #111;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    text-align: left;
+
+    animation: aparecer 0.7s ease;
+}
+
+.barra {
+    background: #2b2b2b;
+
+    color: #aaa;
+
+    padding: 10px 15px;
+
+    font-family: Arial;
+
+    font-size: 13px;
+}
+
+.barra span {
+    margin-left: 10px;
+}
+
+#salida {
+    padding: 20px;
+
+    color: #00ff66;
+
+    font-family: Consolas, monospace;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    min-height: 100px;
+}
+
+.oculto {
+    display: none;
+}
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
